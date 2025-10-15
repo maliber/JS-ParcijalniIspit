@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iTunes Pretraga Pjesama</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" async defer></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>iTunes Pretraga Pjesama</h1>
+
+        <input type="text" id="searchInput" placeholder="Upišite ime pjesme ili izvođača...">
+
+        <div id="loader" class="loader hidden">
+            <p>Pretraživanje, molimo pričekajte...</p>
+        </div>
+
+        <div id="noResults" class="no-results hidden">
+            <p>Nema rezultata za traženi pojam. Pokušajte s drugim unosom.</p>
+        </div>
+
+        <table id="resultsTable">
+            <thead>
+                <tr>
+                    <th>Pjesma</th>
+                    <th>Izvođač</th>
+                </tr>
+            </thead>
+            <tbody id="resultsBody">
+                </tbody>
+        </table>
+    </div>
+
+    
+</body>
+</html>
